@@ -75,7 +75,7 @@ Phone: (+86)177-1736-6933 ｜ Email: <wanyixin0125@sjtu.edu.cn>
 
 ## Research & Project Experience
 
-### 1. End-to-End Water-Jet Impact Force Monitoring System for Household Dishwashers
+### 1. Development and Experimental Validation of a Water Jet Impact Force Monitoring System for Household Dishwashers
 
 Capstone Project with Foshan Shunde Midea Washing Appliances Manufacturing Co., Ltd. ｜ Supervised by Assoc. Prof. Jigang Wu (SJTU) ｜ `Sep. 2026 – Dec. 2026`
 
