@@ -75,25 +75,33 @@ Phone: (+86)177-1736-6933 ｜ Email: <wanyixin0125@sjtu.edu.cn>
 
 ## Research & Project Experience
 
-### 1. Trustworthy Multimodal Enhancement for Click-Through Rate Prediction
+### 1. End-to-End Water-Jet Impact Force Monitoring System for Household Dishwashers
 
-Research Group of Associate Researcher Lanqing Yang (SJTU) & Assoc. Prof. Yanting Zhang(DHU) ｜ `Mar. 2026 – Aug. 2026`
+Capstone Project with Foshan Shunde Midea Washing Appliances Manufacturing Co., Ltd. ｜ Supervised by Assoc. Prof. Jigang Wu (SJTU) ｜ `Sep. 2026 – Dec. 2026`
 
-- Studied multimodal CTR prediction, where inconsistent and noisy image, text and ID signals degrade target item representations. Under the guidance of Associate Researcher Lanqing Yang, proposed a target-side trustworthy enhancement framework that takes the ID representation as a stable behavioral backbone and adaptively regulates multimodal fusion through confidence gating.
+- Served as a core member for data processing and modelling in a Midea-sponsored capstone project that measures the normal impact force and time history of spray and splash water on dishes at different rack positions, providing quantitative evidence for spray-arm hole design, wash-pump configuration and dish placement where post-wash inspection and fluid simulation fall short; three force sensors of different types and a temperature sensor feed the measurement chain, and a digital twin reproduces the shadowing between adjacent dishes.
+- Built the STM32 acquisition and transmission chain from sensor to host: C firmware on an STM32F103 with timer scheduling and SPI polling for periodic scanning of an ADS8688 eight-channel ADC; a signal-conditioning circuit using voltage followers and RC low-pass filtering; and an FT232-based UART link at 230400 baud carrying a chunked frame format with header, sequence number and checksum so that continuous data streams remain traceable.
+- Built the digital twin and an interactive rack-layout tool: a parametric SolidWorks assembly of dishes and sensor patches exported as STEP to serve as the shared geometry baseline for spray simulation and the twin; a JavaScript twin of the dishwasher cavity; and a drag-and-drop slot editor that manages slots on x-axis lanes with an occupancy grid and uses contact points and support angles to give live collision and placement feedback.
+
+### 2. Trustworthy Multimodal Enhancement for Click-Through Rate Prediction
+
+Research Group of Assistant Researcher Lanqing Yang (SJTU) & Assoc. Prof. Yanting Zhang (DHU) ｜ `Mar. 2026 – Aug. 2026`
+
+- Studied multimodal CTR prediction, where inconsistent and noisy image, text and ID signals degrade target item representations. Under the guidance of Assistant Researcher Lanqing Yang, proposed a target-side trustworthy enhancement framework that takes the ID representation as a stable behavioral backbone and adaptively regulates multimodal fusion through confidence gating.
 - Took main responsibility for the research design and implementation: developed the confidence-gating mechanism together with the supporting modules (multimodal interest synergy, structured semantic matching and cross-view contrastive learning), implemented the complete model in PyTorch, and conducted comparative experiments against 15 conventional, sequential and multimodal baselines on three Amazon datasets, where the model achieved the best AUC.
 - Extended the method to a real-world waterfall-style recommendation scenario and built a lightweight variant for deployment-constrained settings, verifying its transferability and engineering feasibility.
-- First author of the paper, leading the overall research and taking primary responsibility for the manuscript preparation, writing, and revision; accepted by ADMA 2026. Also served as the third author on two collaborative papers on text-to-3D generation and controllable garment text synthesis, primarily responsible for English writing and language editing under the guidance of Prof. Yanting Zhang.
+- First author of the paper, leading the overall research and taking primary responsibility for the manuscript preparation, writing, and revision; accepted by ADMA 2026. Also served as the third author on two collaborative papers on text-to-3D generation and controllable garment text synthesis, primarily responsible for English writing and language editing under the guidance of Assoc. Prof. Yanting Zhang.
 
-### 2. Non-Intrusive Online Condition Monitoring for Large-Scale Laboratory Equipment
+### 3. Non-Intrusive Online Condition Monitoring for Large-Scale Laboratory Equipment
 
-Research Group of Prof. Guangtao Xue & Associate Researcher Lanqing Yang, SJTU ｜ `Sep. 2025 – Feb. 2026`
+Research Group of Prof. Guangtao Xue & Assistant Researcher Lanqing Yang, SJTU ｜ `Sep. 2025 – Feb. 2026`
 
 - Participated in developing a low-cost, non-intrusive online condition-monitoring system for large laboratory equipment such as ultra-high-speed centrifuges, addressing limitations of manual inspection and native device interfaces.
 - Deployed integrated sensors for magnetic-field, acceleration, temperature and humidity; constructed signal acquisition pipelines. Determined optimal sensor mounting positions via spatial magnetic-field scanning, and maintained background data-acquisition scripts.
 - Conducted Power Spectral Density (PSD) analysis on magnetic-field signals from centrifuges. Designed operational/standby classification rules based on amplitude ratios between the 50 Hz power-frequency main peak and high-frequency characteristic peaks.
 - Collected thousands of data samples across three devices over half a month. Implemented the full pipeline including sensor sampling, data acquisition, status classification and frontend visualization, delivering reusable acquisition and decision-making modules for follow-up group research.
 
-### 3. LLM-Driven Virtual Deform Simulation Engineer Agent System
+### 4. LLM-Driven Virtual Deform Simulation Engineer Agent System
 
 China Academy of Machinery Beijing Research Institute of Mechanical & Electrical Technology Co., Ltd. (Internship Project) ｜ `Aug. 2025 – Sep. 2025`
 
@@ -101,7 +109,7 @@ China Academy of Machinery Beijing Research Institute of Mechanical & Electrical
 - Completed requirement analysis independently and developed full-stack agent modules: implemented dual-backend LLM interfaces (OpenRouter cloud + local Ollama) to translate natural-language instructions into standardized JSON action sequences; built desktop-control modules with PyAutoGUI; developed a two-stage UI matching scheme (coarse parent-graph matching + fine child-graph alignment) using OpenCV and PIL, and accumulated over 50 UI template screenshots.
 - Implemented a dual-mode execution architecture: AI dynamic parsing plus predefined workflow templates. Integrated safety mechanisms including manual mouse emergency interruption, pre-execution confirmation and human fallback for recognition failures. Validated automation feasibility for professional simulation software through prototyping and demo, and delivered a reusable engineering-simulation agent control framework.
 
-### 4. IoT-based Pet-care & Interaction System
+### 5. IoT-based Pet-care & Interaction System
 
 Course Project, Introduction to Engineering ｜ `Jun. 2024 – Aug. 2024`
 
@@ -113,8 +121,8 @@ Course Project, Introduction to Engineering ｜ `Jun. 2024 – Aug. 2024`
 
 |                             |                                                                                                                                                                                                                                                  |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Programming & Tools**     | C, C++, Python, MATLAB, Verilog; VS Code, PyCharm, OpenCV, PIL, PyAutoGUI, Ollama, OpenRouter API                                                                                                                                                |
-| **Engineering & Analytics** | LLM-based Agent development, LLM API integration, visual UI-location automation, predefined workflow design, sensor deployment & data acquisition, power-spectral-density analysis, IoT system joint debugging, Linux background task management |
+| **Programming & Tools**     | C, C++, Python, MATLAB, Verilog, JavaScript; PyTorch, SolidWorks, VS Code, PyCharm, OpenCV, PIL, PyAutoGUI, Ollama, OpenRouter API                                                                                                                                                |
+| **Engineering & Analytics** | LLM-based Agent development, LLM API integration, visual UI-location automation, predefined workflow design, STM32 firmware development, sensor deployment & data acquisition, power-spectral-density analysis, IoT system joint debugging, Linux background task management |
 | **English**                 | TOEFL: 110/120 (Listening 6/6); CET-6: 614 (Reading 245/249); CET-4: 639 (Listening 249/249). Proficient at reading academic papers, composing English manuscripts and delivering academic presentations in English.                             |
 
 ## Campus & International Experience
